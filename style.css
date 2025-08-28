@@ -78,7 +78,7 @@ padding-right:1;
   flex: 65%;
   height: 100vh;
   background-color: #F2F2FC;
-  padding-right:700px
+  
 }
 
 
@@ -184,14 +184,16 @@ font-size: medium;
   padding: 10px;
   vertical-align: top;
   text-align: left;
+  padding: 20px;
 }
 
 .skill-bar{
   background-color: #E3E3E3;
   height: 8px;
-  width: 450px;
+  width: 465px;
   border-radius: 5px;
   margin-top: 5px;
+  margin-bottom: 30px;
 }
 
 .fill{
@@ -199,3 +201,53 @@ font-size: medium;
   height: 100%;
   border-radius: 5px;
 }
+
+.information hr{
+  width: 290px;
+}
+
+.button{
+  display: flex;
+  flex-direction: column;
+  background-color: #EC1839;
+  border-radius: 20px;
+  text-align: center;
+  width: 163px;
+  height: 45px;
+  justify-content: center;
+  margin-top: 50Px;
+  transition: 0.3s;
+}
+
+.hov :hover{
+  transform: scale(1.2);
+}
+
+.button p{
+  color: #E3E3E3;
+  position: relative;
+}
+
+.hov{
+  display: flex;
+  gap: 20px;
+}
+
+.button-2{
+  display: flex;
+  flex-direction: column;
+  background-color: #EC1839;
+  border-radius: 20px;
+  text-align: center;
+  width: 130px;
+  height: 45px;
+  justify-content: center;
+  margin-top: 50Px;
+  transition: 0.3s;
+}
+
+.button-2{
+  color: #E3E3E3;
+}
+
+
