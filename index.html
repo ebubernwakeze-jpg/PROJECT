@@ -4,28 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Website</title>
-    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="sidebar">
-        <img src="ASSETS/IMAGES/logo name.png" alt="logo">
-        <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="blog.html/">Blog</a></li>
-            <li><a href="contact.html">Contact</a></li>
+        <section class="first">
+            <div class="logo">
+            <img src="ASSETS/IMAGES/logo name.png" width="180" height="70" alt="logo">
+            </div>
+        <ul class="line">
+            <li><a href="#home"><img src="ASSETS/IMAGES/home.png" alt="home">Home</a></li><hr>
+            <li><a href="#about"><img src="ASSETS/IMAGES/profile.icon.png" alt="about">About</a></li><hr>
+            <li><a href="services.html"><img src="ASSETS/IMAGES/service.icon.png" alt="services">Services</a></li><hr>
+            <li><a href="portfolio.html"><img src="ASSETS/IMAGES/suitcase.icon.png" alt="portfolio">Portfolio</a></li><hr>
+            <li><a href="blog.html"><img src="ASSETS/IMAGES/envelope.icon.png" alt="blog">Blog</a></li><hr>
+            <li><a href="contact.html"><img src="ASSETS/IMAGES/messages.icon.png" alt="contact">Contact</a></li><hr>
         </ul>
-    </div>
-   
-    
-         <header>
-            <div class="profile picture">
+        </section>
+        <main>
+        <section class="second">
+            <div class="profile-picture">
             <img src="ASSETS/IMAGES/prifile pic.jpeg" alt="profile">
-         </div>
-        <h2>Ebube Nwakeze</h2>
-        <div class="under name">
+            </div>
+            <div class="user-name">
+            <h2>Ebube Nwakeze</h2>
+            </div>
+            <div class="links">
              <ul>
                 <a href="#" class="social-icon">
                     <img src="ASSETS/IMAGES/twitter.png" alt="twitter" width="40" height="40">
@@ -34,35 +37,57 @@
                      <img src="ASSETS/IMAGES/facebook.png" alt="facebook" width="40" height="40">
                 </a>
                 <a href="#" class="social-app">
-                     <img src="ASSETS/IMAGES/insta.png" alt="instagram" width="40" height="40">
+                     <img src="ASSETS/IMAGES/instagram.png" alt="instagram" width="40" height="40">
                 </a>
                 <a href="#" class="social-image">
                      <img src="ASSETS/IMAGES/linkedin.png" alt="linkedin" width="40" height="40">
                 </a>
              </ul>
-        </div>
-    </div>
-         </header>
-   
-    <input type="checkbox" id="toggleSwitcher" hidden>
-   
-    <label for="toggleSwitcher" class="settings-btn">
-    <i class="fas fa-cog"></i>
-  </label>
-
-  <div class="style-switcher">
-    <h3>Style Switcher</h3>
-    <div class="colors">
-      <span class="color red"></span>
-      <span class="color blue"></span>
-      <span class="color orange"></span>
-      <span class="color yellow"></span>
-      <span class="color green"></span>
-    </div>
-
-    <h4>Body Skin</h4>
-    <label><input type="radio" name="theme" checked> Light</label><br>
-    <label><input type="radio" name="theme"> Dark</label>
-  </div>
+            </div>
+            </section><hr>
+            <section id="about" class="third">
+            <h1><strong>About Me</strong></h1>
+                <div class="line-one"></div>
+                <div class="line-two"></div><br><br>
+               <div class="text"><h2 class="blue">I'm Ebube Nwakeze and <span style="color: red;">Web Developer</span></h2></div>
+               <p class="intro">Hi! My name is Ebube Nwakeze. I am a Web Developer, and I'm very passionate and dedicated to my work. With 10 years experience as a professional Web developer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step of the design process, from discussion and collaboration.</p><br><br>
+         <div class="information">
+            <div class="information-1">
+                <h2 class="details-1">
+                <p><strong class="birthday">Birthday :</strong> <span style="font-weight: lighter;">May 22 2008</span></p>
+                <br><hr>
+                <p><strong class="website">Website :</strong><span style="font-weight: lighter;"> www.domain.com </span></p>
+                <br><hr>
+                <p><strong class="degree">Degree :</strong><span style="font-weight: lighter;">Software Web Development</span></p>
+                <br><hr>
+                <P><strong class="city">City :</strong><span style="font-weight: lighter;">Nigeria</span></P>
+                <br><hr>
+                </h2>
+             </div>
+                <div class="information-2">
+                    <h2 class="details-2">
+                    <p><strong class="age">Age :</strong> <span style="font-weight: lighter;">17</span></p>
+                    <br><hr>
+                    <p><strong class="email">Email :</strong><span style="font-weight: lighter;"> ebubernwakeze@gmail.com<span><p>
+                    <br><hr>
+                    <p><strong class="phone">Phone :</strong><span style="font-weight: lighter;">08146209580</span></p>
+                    <br><hr>
+                    <P><strong class="freelance">Freelance:</strong><span style="font-weight: lighter;">Available</span></P>
+                    <br><hr>
+                    </h2>
+                </div>
+                <div class="graph">
+                    <p>JavaScript<span style="float:right">76%</span></p>
+                    <div class="skill-bar"><div class="fill" style="width:76%"></div></div>
+                    <p>Wordpress<span style="float:right">90%</span></p>
+                    <div class="skill-bar"><div class="fill" style="width:90%"></div></div>
+                    <p>Java<span style="float:right">80%</span></p>
+                    <div class="skill-bar"><div class="fill" style="width:80%"></div></div>
+                    <p>Bootstrap<span style="float:right">60%</span></p>
+                    <div class="skill-bar"><div class="fill" style="width:60%"></div></div>
+                </div>
+         </div>
+            </section>
+    </main>
 </body>
 </html>
